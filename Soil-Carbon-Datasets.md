@@ -1,0 +1,4 @@
+- [WISE - Global Soil Profile Data, version 3.1](https://data.isric.org/geonetwork/srv/eng/catalog.search#/metadata/a351682c-330a-4995-a5a1-57ad160e621c)
+- [International Soil Carbon Network (ISCN)](https://iscn.fluxdata.org/data/access-data/map-based-data/)
+- [USDA - Natural Resources Conservation Service Soils - Rapid Carbon Assessment (RaCA)](https://www.nrcs.usda.gov/wps/portal/nrcs/detail/soils/survey/?cid=nrcs142p2_054164)
+- [USDA Forest Service - Forest Inventory and Analysis National Program](https://www.fia.fs.fed.us/program-features/indicators/soils/index.php)
